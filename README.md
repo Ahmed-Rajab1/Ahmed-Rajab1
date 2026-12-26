@@ -27,8 +27,3 @@ I'm passionate about discovering vulnerabilities, exploring security tools, and 
 ![](https://streak-stats.demolab.com/?user=Ahmed-Rajab1&theme=dark&hide_border=false)
 
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=Ahmed-Rajab1&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-## 🏆 GitHub Trophies
-
-![](https://github-profile-trophy.vercel.app/?username=Ahmed-Rajab1&theme=dark&no-frame=false&no-bg=false&margin-w=4)
-
