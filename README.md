@@ -1,44 +1,18 @@
 # 💫 About Me
 
-👋 Hi, I'm Ahmed Ragab!
+👋 Hi, I'm Ahmed Ragab, a Computer Science student at **Ain Shams University** interested in **Cybersecurity, Penetration Testing, and Bug Hunting**.
 
-I'm a Computer Science student at **Ain Shams University**, passionate about **Cybersecurity, Penetration Testing, and Bug Hunting**.
+I'm passionate about discovering vulnerabilities, exploring security tools, and building automation scripts to make security testing more efficient.
 
-I'm constantly working on improving my cybersecurity skills, exploring different tools and techniques, and learning how to identify and understand security vulnerabilities.
-
-I'm particularly interested in building my own automation tools to make security testing and bug hunting more efficient. I enjoy exploring how things work under the hood and finding ways to make systems more secure.
-
-### 🔭 I'm currently working on
-- Improving my penetration testing and bug hunting skills.
-- Exploring cybersecurity tools and practical security research.
-- Building small automation projects to simplify security testing.
-
-### 🤝 I'm looking to collaborate on
-- Cybersecurity projects.
-- Security research and automation tools.
-- Open-source projects related to cybersecurity.
-
-### 🌱 I'm currently learning
-- Web Application Security.
-- Penetration Testing.
-- Security Automation.
-
-### 💬 Ask me about
-- Cybersecurity fundamentals.
-- Bug Hunting.
-- Anything related to learning and exploring technology!
-
-### ⚡ Fun fact
-I'm a coffee enthusiast ☕
-
-### 📫 Get in touch
-**Email:** [ahmedrajabjaber@gmail.com](mailto:ahmedrajabjaber@gmail.com)
-
-Feel free to reach out. I'm always open to learning, sharing knowledge, and connecting with fellow developers and cybersecurity enthusiasts!
+- 🔭 **Working on:** Improving my pentesting skills and developing security automation tools.
+- 🌱 **Learning:** Web Security, Penetration Testing, and Security Automation.
+- 🤝 **Open to:** Cybersecurity collaborations and open-source projects.
+- 💬 **Ask me about:** Cybersecurity fundamentals and Bug Hunting.
+- ⚡ **Fun fact:** I love coffee and cats ☕
 
 ---
 
-## 🌐 Socials
+📫 **Contact:** 
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-ragab-122604356/) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ahmedrgb.business@gmail.com)
 
