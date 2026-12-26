@@ -8,11 +8,11 @@ I'm passionate about discovering vulnerabilities, exploring security tools, and 
 - 🌱 **Learning:** Web Security, Penetration Testing, and Security Automation.
 - 🤝 **Open to:** Cybersecurity collaborations and open-source projects.
 - 💬 **Ask me about:** Cybersecurity fundamentals and Bug Hunting.
-- ⚡ **Fun fact:** I love coffee and cats ☕
+- ⚡ **Fun fact:** I love coffee and cats 🐱☕
 
 ---
 
-📫 **Contact:** 
+📫 **Contact & Socials:** 
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-ragab-122604356/) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ahmedrgb.business@gmail.com)
 
@@ -32,6 +32,3 @@ I'm passionate about discovering vulnerabilities, exploring security tools, and 
 
 ![](https://github-profile-trophy.vercel.app/?username=Ahmed-Rajab1&theme=dark&no-frame=false&no-bg=false&margin-w=4)
 
----
-
-![](https://komarev.com/ghpvc/?username=Ahmed-Rajab1&icon=0&color=0)
