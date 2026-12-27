@@ -21,4 +21,4 @@ I'm passionate about discovering vulnerabilities, exploring security tools, and 
 
 ## 📊 GitHub Stats
 
-![](https://streak-stats.demolab.com/?user=Ahmed-Rajab1&theme=dark&hide_border=false)
+![](https://streak-stats.demolab.com/?user=Ahmed-Rajab1&theme=dark&hide_border=true)
